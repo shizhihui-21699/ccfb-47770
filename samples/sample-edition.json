@@ -1,0 +1,40 @@
+{
+  "id": "ed-20261205-night",
+  "date": "2026-12-05",
+  "pageCapacity": 100,
+  "config": {
+    "timeBudgetMs": 2000,
+    "nodeBudget": 120000,
+    "maxPages": 96
+  },
+  "articles": [
+    { "id": "A01", "title": "我市今夜迎入冬首场降雪 市政部门连夜除雪", "area": 42, "continuable": false },
+    { "id": "A02", "title": "地铁新线今晚通车 末班车延时至零点", "area": 36, "continuable": false },
+    { "id": "A03", "title": "深度调查:夜经济里的点灯人——深夜食堂的十二个小时", "area": 150, "continuable": true },
+    { "id": "A04", "title": "同城德比战报:补时绝杀 主队三比二", "area": 28, "continuable": false },
+    { "id": "A05", "title": "跨年演唱会阵容公布 三地联动直播", "area": 24, "continuable": false },
+    { "id": "A06", "title": "十一月夜市消费数据发布 同比增长两成", "area": 20, "continuable": false },
+    { "id": "A07", "title": "深夜公交调整三条路线 覆盖产业园", "area": 18, "continuable": false },
+    { "id": "A08", "title": "社论:把温暖送到夜班路上", "area": 16, "continuable": false }
+  ],
+  "photos": [
+    { "id": "P01", "title": "头版雪景大图:火车站前的雪夜", "area": 30, "color": true },
+    { "id": "P02", "title": "跨年演唱会舞台效果图", "area": 18, "color": true },
+    { "id": "P03", "title": "地铁新线站台实景", "area": 16, "color": false },
+    { "id": "P04", "title": "德比补时进球瞬间", "area": 14, "color": false },
+    { "id": "P05", "title": "夜市美食街灯火", "area": 12, "color": true },
+    { "id": "P06", "title": "深夜公交站牌", "area": 10, "color": false }
+  ],
+  "ads": [
+    { "id": "AD-COKE", "title": "可口可乐 冬日暖瓶促销", "area": 40, "color": true, "brand": "可口可乐", "competitorGroup": "cola", "centerSpread": false },
+    { "id": "AD-PEPSI", "title": "百事可乐 跨年狂欢季", "area": 36, "color": true, "brand": "百事可乐", "competitorGroup": "cola", "centerSpread": false },
+    { "id": "AD-MENGNIU", "title": "蒙牛 每晚一杯温奶", "area": 30, "color": true, "brand": "蒙牛", "competitorGroup": "dairy", "centerSpread": false },
+    { "id": "AD-YILI", "title": "伊利 纯牛奶品质升级", "area": 28, "color": true, "brand": "伊利", "competitorGroup": "dairy", "centerSpread": false },
+    { "id": "AD-AUTO", "title": "星驰全新SUV 中心跨版震撼上市", "area": 180, "color": true, "brand": "星驰汽车", "competitorGroup": null, "centerSpread": true },
+    { "id": "AD-HDL", "title": "海底捞 深夜营业到凌晨", "area": 22, "color": false, "brand": "海底捞", "competitorGroup": null, "centerSpread": false },
+    { "id": "AD-JD", "title": "京东 双十二好物节", "area": 24, "color": true, "brand": "京东", "competitorGroup": null, "centerSpread": false },
+    { "id": "AD-MT", "title": "美团 外卖夜宵不打烊", "area": 18, "color": false, "brand": "美团", "competitorGroup": null, "centerSpread": false },
+    { "id": "AD-LJ", "title": "链家 年末置业指南", "area": 16, "color": false, "brand": "链家", "competitorGroup": null, "centerSpread": false },
+    { "id": "AD-CM", "title": "中国移动 5G 畅聊套餐", "area": 20, "color": true, "brand": "中国移动", "competitorGroup": null, "centerSpread": false }
+  ]
+}
