@@ -1,0 +1,6 @@
+com/metrodaily/layout/engine/ScalabilityTest.class
+com/metrodaily/layout/engine/GreedySolverTest.class
+com/metrodaily/layout/engine/BacktrackingSolverTest.class
+com/metrodaily/layout/engine/PrintingRulesTest.class
+com/metrodaily/layout/json/LayoutJsonTest.class
+com/metrodaily/layout/engine/EndToEndLayoutTest.class

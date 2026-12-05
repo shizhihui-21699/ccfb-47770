@@ -1,0 +1,29 @@
+{
+  "pageCapacity": 200,
+  "deadlineMillis": 3000,
+  "press": { "minSheets": 1, "maxSheets": 8, "colorPairCapacity": 4 },
+  "articles": [
+    { "id": "lead",     "size": 150, "color": "COLOR_REQUIRED", "jumpable": false, "sequence": 0 },
+    { "id": "politics", "size": 260, "color": "BLACK_ONLY",     "jumpable": true,  "sequence": 1 },
+    { "id": "economy",  "size": 180, "color": "BLACK_ONLY",     "jumpable": false, "sequence": 2 },
+    { "id": "metro",    "size": 140, "color": "BLACK_ONLY",     "jumpable": false, "sequence": 3 },
+    { "id": "sports",   "size": 160, "color": "COLOR_REQUIRED", "jumpable": false, "sequence": 4 },
+    { "id": "culture",  "size": 120, "color": "BLACK_ONLY",     "jumpable": false, "sequence": 5 }
+  ],
+  "images": [
+    { "id": "lead-photo",   "size": 90, "color": "COLOR_REQUIRED", "articleId": "lead" },
+    { "id": "sports-photo", "size": 70, "color": "BLACK_ONLY",     "articleId": "sports" }
+  ],
+  "ads": [
+    { "id": "center-auto", "size": 60, "rightSize": 60, "color": "BLACK_ONLY",
+      "competitorGroup": "auto", "centerSpread": true, "value": 1200 },
+    { "id": "telco-a", "size": 80, "rightSize": 0, "color": "COLOR_REQUIRED",
+      "competitorGroup": "telco", "centerSpread": false, "value": 900 },
+    { "id": "telco-b", "size": 70, "rightSize": 0, "color": "BLACK_ONLY",
+      "competitorGroup": "telco", "centerSpread": false, "value": 600 },
+    { "id": "bank", "size": 90, "rightSize": 0, "color": "BLACK_ONLY",
+      "competitorGroup": null, "centerSpread": false, "value": 450 },
+    { "id": "mall", "size": 60, "rightSize": 0, "color": "BLACK_ONLY",
+      "competitorGroup": null, "centerSpread": false, "value": 200 }
+  ]
+}
